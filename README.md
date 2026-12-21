@@ -1,4 +1,4 @@
-<img width="468" height="14" alt="image" src="https://github.com/user-attachments/assets/8468e2df-a725-42e0-98a9-0e04b6a2c818" /># ConsensusMetaDA
+# ConsensusMetaDA
 
 ConsensusMetaDA is an R package for microbiome analysis using multiple algorithms - reaching consensus. No one tool perform best DA anlayes on metaganome data. Hence it needs a consensus approach to obtain more robust differential abundant microbiome. ConsensusMetaDA helps achieve this using seven popularly used tools. ConsensusMetaDA uses popular phyloseq or biom format and samples table as input to perform DA along with it generates standard microbiome visualisation plots such as Alpha Diversity, Beta Diversity, Rarefaction curve, Bidirectional plot and Scale plot at various taxa levels.
 
